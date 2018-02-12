@@ -27,7 +27,7 @@
         "logDriver": "awslogs",
         "options": {
           "awslogs-group": "{{ebEnv}}-app",
-          "awslogs-region": "{{region}}"
+          "awslogs-region": "us-east-1"
         }
       }
     }
